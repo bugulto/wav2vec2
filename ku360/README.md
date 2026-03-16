@@ -2,7 +2,7 @@
 
 KU360 is a comprehensive mobile application designed for students and faculty of Kathmandu University (KU). Built with **Flutter**, it provides a seamless user experience for accessing course materials, routines, notices, and personal profiles.
 
-## 🚀 Tech Stack & Libraries
+## Tech Stack & Libraries
 
 - **Framework:** Flutter / Dart
 - **State Management:** Riverpod (`flutter_riverpod`, `riverpod_annotation`)
@@ -12,7 +12,7 @@ KU360 is a comprehensive mobile application designed for students and faculty of
 - **UI Components:** `cupertino_icons`, `iconsax`, `google_nav_bar`, `smooth_page_indicator`
 - **Other:** `flutter_pdfview` for document viewing, `url_launcher`
 
-## 📱 Features
+## Features
 
 - **Authentication:** Secure login and registration.
 - **Onboarding Experience:** Smooth onboarding for new users.
@@ -20,7 +20,7 @@ KU360 is a comprehensive mobile application designed for students and faculty of
 - **Academics:** Browse chapters and course materials directly in the app.
 - **Profile:** Manage user information.
 
-## 🛠️ Getting Started
+## Getting Started
 
 Follow these steps to set up the project locally.
 
@@ -64,5 +64,5 @@ Ensure you have the following installed:
    flutter run
    ```
 
-## 🛡️ Security
+## Security
 Ensure your `.env` file is never checked into source control. It has been appropriately added to the `.gitignore` to prevent accidental uploads.

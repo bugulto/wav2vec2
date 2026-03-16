@@ -2,7 +2,7 @@
 
 This repository contains the Node.js/Express backend for the KU360 application. It serves as the RESTful API for handling user authentication, profile management, exams/notices scraping, and integration with the Supabase PostgreSQL database.
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - **Runtime Environment:** Node.js
 - **Framework:** Express.js
@@ -11,7 +11,7 @@ This repository contains the Node.js/Express backend for the KU360 application. 
 - **File Uploads:** express-fileupload & Cloudinary integration
 - **Email/OTP:** Nodemailer (via Gmail App Passwords)
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 ku360_backend/
@@ -26,7 +26,7 @@ ku360_backend/
 └── package.json    # Project dependencies and scripts
 ```
 
-## 🛠️ Getting Started
+## Getting Started
 
 Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
@@ -63,11 +63,11 @@ You will need the following installed on your machine:
    ```
    The server will start running on your configured port (default is 5000) using `nodemon` for auto-reloading.
 
-## 🛡️ Security
+## Security
 
 - **Environment Variables:** All secrets like `DB_URI`, `JWT_SECRET`, and `API_KEY` are stored in `.env` and are safely ignored by `.gitignore`.
 - **CORS:** Cross-Origin Resource Sharing is enabled for frontend access.
 
-## 📝 License
+## License
 
 This project is licensed under the ISC License.
